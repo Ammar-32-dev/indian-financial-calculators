@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Swiss Design Base Styles */
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-white text-charcoal;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-black font-bold;
+  }
+  
+  p {
+    @apply text-charcoal;
+  }
+  
+  /* Focus styles for accessibility */
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    @apply outline-none ring-2 ring-black ring-offset-2;
+  }
+  
+  /* Reduce motion for users who prefer it */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  
+  /* Swiss Design grid system */
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Utility classes for Swiss Design principles */
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Ensure consistent rendering */
+  img {
+    object-position: top;
+  }
+  
+  /* Remove default button styles */
+  button {
+    @apply bg-transparent border-none p-0 m-0;
+  }
+  
+  /* Chart container styling */
+  .chart-container {
+    @apply relative w-full h-full;
+  }
+  
+  /* Table styling following Swiss Design */
+  table {
+    @apply w-full border-collapse;
+  }
+  
+  th, td {
+    @apply border border-gray-light p-3 text-sm;
+  }
+  
+  th {
+    @apply bg-surface font-bold text-black uppercase;
+  }
+  
+  /* Form styling */
+  input, select, textarea {
+    @apply border border-gray-light bg-white px-3 py-2 text-base;
+  }
+  
+  input:focus, select:focus, textarea:focus {
+    @apply border-2 border-black outline-none;
+  }
+  
+  /* Link styling */
+  a {
+    @apply text-accent-primary no-underline;
+  }
+  
+  a:hover {
+    @apply underline;
+  }
+  
+  /* Animation utilities */
+  .animate-fade-in {
+    animation: fadeIn 200ms ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 200ms ease-out;
+  }
+}
+
+/* Keyframe animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
