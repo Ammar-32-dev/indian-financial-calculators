@@ -2,10 +2,6 @@
 
 A comprehensive, professional-grade financial calculator website designed specifically for Indian users. Built with modern web technologies and featuring Swiss Design aesthetics for maximum trust and usability.
 
-## 🌟 Live Demo
-
-**Live Website:** [https://z0ele7b5kw6r.space.minimax.io](https://z0ele7b5kw6r.space.minimax.io)
-
 ## 🎯 Features
 
 ### 🏦 EMI Calculator
